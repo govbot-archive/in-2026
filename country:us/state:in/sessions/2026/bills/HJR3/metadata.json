@@ -1,0 +1,103 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HJR 3",
+  "title": "Membership of the general assembly.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [
+    "GENERAL ASSEMBLY; House of Representatives",
+    "GENERAL ASSEMBLY; Senate"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Increases the membership of the Indiana senate to 100 members and the membership of the Indiana house of representatives to 200 members. This proposed amendment has not been previously agreed to by a general assembly."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2026-hjr3"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Dvorak",
+      "date": "2026-01-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Rules and Legislative Procedures",
+      "date": "2026-01-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Rules and Legislative Procedures",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Ryan Dvorak",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ryan Dvorak\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Resolution (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2026/house/resolutions/HJ0003/HJ0003.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2026/resolutions/house/joint/3",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2026/bills/hj0003",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:26Z",
+    "text_extraction_latest_update": "2026-07-21T19:15:30.306038Z"
+  }
+}

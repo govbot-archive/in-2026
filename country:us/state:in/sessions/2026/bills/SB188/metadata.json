@@ -1,0 +1,136 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 188",
+  "title": "Parking at Lake Michigan beaches.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "COUNTIES; Lake",
+    "CRIMINAL LAW AND PROCEDURE; Motor Vehicle Offenses (Excluding Traffic Violations)",
+    "FINANCIAL SERVICES; Bonds (Non-Judicial)",
+    "HEALTH; Emergency Medical Services (EMS)",
+    "HEALTH; Generally",
+    "HOMELAND SECURITY; Fire and Public Safety Training and Certification",
+    "LOCAL GOVERNMENT; Generally",
+    "NATURAL RESOURCES; Lakes, Ponds, and Reservoirs",
+    "RECREATION AND ENTERTAINMENT",
+    "TRANSPORTATION; Generally",
+    "TRANSPORTATION; Traffic Rules, Regulations, Penalties, and Violations"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Prohibits a municipality from charging parking fees at a municipally owned parking lot at a municipal park beach on Lake Michigan, unless the municipality has: (1) a lifeguard on duty at the beach during the hours that swimming is allowed; and (2) public rescue equipment installed on any pier or public access site of the municipality. Allows a municipality to charge parking fees without satisfying the lifeguard requirement while notes, bonds, leases, or other obligations are outstanding that the municipality: (1) issued, incurred, or entered into before July 1, 2026; and (2) pays or pledged to pay from parking fee revenues. Prohibits a municipality from pledging or using parking fees to pay bonds, leases, or other debt obligations issued, incurred, or entered into after June 30, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2026-sb188"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senator Bohacek",
+      "date": "2026-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Natural Resources",
+      "date": "2026-01-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Natural Resources",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    },
+    {
+      "description": "Withdrawn",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "withdrawal"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mike Bohacek",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mike Bohacek\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0188/SB0188.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0188.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2026/fiscal-notes/SB0188.01.INTR/SB0188.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/188",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2026/bills/sb0188",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:26Z",
+    "text_extraction_latest_update": "2026-07-21T19:06:36.102157Z"
+  }
+}

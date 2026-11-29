@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB 1297",
+  "title": "Water intensive facilities.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Economic Development Corporation (IEDC)",
+    "AGENCIES; Finance Authority (IFA)",
+    "CONSTRUCTION",
+    "UTILITIES; Water"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that if a proposed economic development project includes proposed construction or establishment of a facility that will consume an average of at least 500,000 gallons of water per day in ordinary operation (water intensive facility), the Indiana finance authority (IFA) may not approve a bid for the project, the Indiana economic development corporation (IEDC) may not grant a job creation incentive for the project, and a local unit may not provide financing for the project unless the IFA, IEDC, or local unit: (1) provides notice of the proposed water intensive facility to the water utility that provides water utility service to the proposed location of the water intensive facility; (2) receives from the water utility a plan for provision of water utility service to the water intensive facility; (3) determines that the water utility's plan adequately ensures that: (A) the water utility can reliably meet both the ordinary and peak water demand of the water intensive facility; and (B) incremental costs of supplying water to the water intensive facility will be allocated to and paid by the water intensive facility; and (4) provides the water utility's plan to the local plan commission."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2026-hb1297"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Representative Burton",
+      "date": "2026-01-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Utilities, Energy and Telecommunications",
+      "date": "2026-01-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Utilities, Energy and Telecommunications",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Alex Burton",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Alex Burton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1297/HB1297.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1297.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2026/fiscal-notes/HB1297.01.INTR/HB1297.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2026/bills/house/1297",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2026/bills/hb1297",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:26Z",
+    "text_extraction_unavailable": {
+      "reason": "no_text_layer",
+      "checked_at": "2026-08-08T08:51:31.977381Z"
+    },
+    "text_extraction_latest_update": "2026-09-29T17:08:20.591248Z"
+  }
+}

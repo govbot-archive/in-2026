@@ -1,0 +1,176 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 252",
+  "title": "Criminal law matters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "AGENCIES; Department of Corrections (DOC)",
+    "AGENCIES; Prosecuting Attorneys Council (IPAC)",
+    "CORRECTIONS; Adult Inmates and Facilities",
+    "CORRECTIONS; Community Corrections",
+    "CRIMINAL LAW AND PROCEDURE; Offenses Against Persons",
+    "CRIMINAL LAW AND PROCEDURE; Prosecuting Attorneys (Non-Elected)",
+    "CRIMINAL LAW AND PROCEDURE; Victims"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Provides that a person who commits a criminal offense commits a separate offense for each victim of the offense. Requires the department of correction to weekly transport sentenced offenders from the Marion County adult detention center to the appropriate correctional facility. Removes a provision allowing an automatic change of judge when a judge rejects a plea agreement in a misdemeanor case. Allows the state to appeal a sentence in a criminal case. Makes sentences nonsuspendible for: (1) crimes of violence; and (2) persons charged with a felony who have a prior felony conviction. Provides that an inmate may earn not more than six months of educational credit for participating in an individualized case management plan. Increases the penalty for invasion of privacy if the crime is committed by a person against whom domestic battery charges are pending. Provides that crimes committed against different victims during the same episode of criminal conduct do not count against the sentencing cap that applies to crimes committed as part of the same episode of criminal conduct. Specifies that persons convicted of certain crimes may not participate in a community corrections program. Increases the penalty for: (1) reckless homicide; (2) involuntary manslaughter; and (3) reckless supervision; to a Level 4 felony. Establishes the public prosecution fund and a prosecuting attorney compensation fee of $40, which will be deposited in the public prosecution fund. Provides that a county may be reimbursed for certain prosecutorial expenses from the fund, unless the prosecuting attorney in the county is a noncompliant prosecuting attorney. Requires the Indiana prosecuting attorney's council to set standards for reimbursement. Makes it malicious littering, a Class A misdemeanor, for a person to place refuse on the property of another person with the intent to cause the owner or occupant of the property to reasonably fear for their physical safety."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2026-sb252"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Authored by Senators Freeman, Carrasco",
+      "date": "2026-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:25Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Corrections and Criminal Law",
+      "date": "2026-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Corrections and Criminal Law",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:25Z"
+      }
+    },
+    {
+      "description": "Committee report: amend do pass adopted; reassigned to Committee on Appropriations",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Appropriations",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:25Z"
+      }
+    },
+    {
+      "description": "Senator Ford J.D. added as coauthor",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:25Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Aaron Freeman",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Aaron Freeman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cyndi Carrasco",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cyndi Carrasco\"}",
+      "organization_id": null
+    },
+    {
+      "name": "J.D. Ford",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"J.D. Ford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0252/SB0252.02.COMS.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Introduced Senate Bill (S)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0252/SB0252.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: SB0252.02.COMS.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2026/fiscal-notes/SB0252.02.COMS/SB0252.02.COMS.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/252",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2026/bills/sb0252",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:25Z",
+    "text_extraction_latest_update": "2026-08-08T05:04:34.176789Z"
+  }
+}

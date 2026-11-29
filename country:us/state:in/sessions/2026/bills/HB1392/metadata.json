@@ -1,0 +1,138 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB 1392",
+  "title": "Involuntary substance use disorder treatment.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "ADDICTION SERVICES; Illicit Drugs, Prescription Drugs, Substances, and Alcohol",
+    "COURTS; Generally",
+    "CRIMINAL LAW AND PROCEDURE; Evidence",
+    "HEALTH CARE PROFESSIONALS; Doctors and Physicians",
+    "HEALTH; Billing and Costs",
+    "LAW ENFORCEMENT; Generally",
+    "PUBLIC DEFENDER; Generally"
+  ],
+  "abstracts": [
+    {
+      "note": "Digest",
+      "abstract": "Allows an individual's spouse, legal guardian, friend, or relative to petition a court for involuntary substance use disorder treatment. Requires a petition to include certain information and allows a court to dismiss a petition, without prejudice, if it does not contain the required information. Requires the court to appoint a public defender if the individual subject to a petition seeking involuntary substance use disorder treatment is not represented by an attorney. Requires a court to order the individual to be evaluated by two medical providers, one of which must be a licensed physician, if the court finds that: (1) the individual has a substance use disorder; (2) because of the individual's substance use disorder, the individual is experiencing impaired judgment and is unable to independently maintain the individual's activities of daily living or is a danger to self or others; and (3) the individual refuses to voluntarily participate in substance use disorder treatment. Allows a court to order a local law enforcement agency to consider whether an individual meets the criteria for emergency detention under certain circumstances. Requires a medical provider who completes an evaluation concerning an individual's need for substance use disorder treatment to submit the evaluation to the court. Specifies that after receiving an evaluation from a medical provider, the court may dismiss the petition or set a hearing for further evidence to be presented about the individual's need for substance use disorder treatment. Requires a court to order involuntary substance use disorder treatment for a period of between 60 and 360 days if medical evidence supports that the individual requires immediate treatment for a substance use disorder and the individual has refused treatment. Requires the petitioner to pay all medical expenses that result from a respondent receiving court ordered involuntary substance use disorder treatment. Specifies that a respondent may be subject to contempt proceedings for a failure or refusal to comply with a court order issued in response to the petition for involuntary substance use disorder treatment."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-in-2026-hb1392"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Coauthored by Representative Goss-Reaves",
+      "date": "2026-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    },
+    {
+      "description": "Authored by Representative Patterson",
+      "date": "2026-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    },
+    {
+      "description": "First reading: referred to Committee on Judiciary",
+      "date": "2026-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:26Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lindsay Patterson",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lindsay Patterson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lori Goss-Reaves",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lori Goss-Reaves\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced House Bill (H)",
+      "links": [
+        {
+          "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1392/HB1392.01.INTR.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note: HB1392.01.INTR.FN001",
+      "links": [
+        {
+          "url": "https://api.iga.in.gov/2026/fiscal-notes/HB1392.01.INTR/HB1392.01.INTR.FN001?format=pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://iga.in.gov/legislative/2026/bills/house/1392",
+      "note": ""
+    },
+    {
+      "url": "https://api.iga.in.gov/2026/bills/hb1392",
+      "note": "API details"
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:in/government",
+    "name": "Indiana",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:in"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:26Z",
+    "text_extraction_latest_update": "2026-07-21T19:57:20.650148Z"
+  }
+}
